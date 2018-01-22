@@ -21,6 +21,7 @@ Briefly explain how the project meets a real-world need.
 
 Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product.
 - existing apps include VR
+- Existing AR games, especially Ingress, which focuses on points of interest suggested by users and features team competition
 
 ## Proposed Solution
 
