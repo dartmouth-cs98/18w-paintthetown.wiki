@@ -67,11 +67,12 @@ large scale: Global stats
 5. Paint Persistence
 6. Paint TURBO
 7. Game Mechanics
-&nbsp; a. user stats/points
-&nbsp; b. clans
-&nbsp; c. challenges
-&nbsp; d. trivia
-&nbsp; e. generated POIs
+7. Game Mechanics
+  1. user stats/points
+  2. clans
+  3. challenges
+  4. trivia
+  5. generated POIs
 8. Finished Product
 
 
