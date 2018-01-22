@@ -8,14 +8,19 @@ Welcome to the 18w-paintthetown wiki!
 ## Problem Statement
 
 What is the problem you are aiming to solve? Who are your target users?
+- everyone. app game players. travelers.
+- make traveling more fun, allow user to interact with their environment in a different, fun, competitive way.
 
 ## Impact
 
 Briefly explain how the project meets a real-world need.
+- allows people to be creative and "draw on buildings" lol without actually graffitiing things.
+- allows people to connect and interact with their environment in a new, fun way through our game
 
 ## Prior Work
 
 Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product.
+- existing apps include VR
 
 ## Proposed Solution
 
@@ -25,13 +30,35 @@ Briefly describe your proposed solution.  How does it work and what does it do?
 
 Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc).
 
+Mauricio Esquivel Rogel
+
+
+Morgan Philie
+
+
+Acacia Hoisington
+
+
+Theodore Bausch
+
+
+Wyatt Prill
+
+
+Alexander Sheehan
+
+
 ## Strategy
 
 Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
 
+#Testing
+- create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth lol
+
 ## Implementation Challenges
 
 What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.
+-
 
 ## Meeting Schedule
 
