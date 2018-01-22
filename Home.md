@@ -83,7 +83,7 @@ large scale: Global stats
 
 What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.
 - access to necessary data and libraries (3D models) --> we are researching possible avenues of approach for this problem
-- paint persistence across users --> this will be tricky... key aspect of our implementation; database implementation will help alleviate problems here
+- paint persistence across users --> this will be tricky and it's a key aspect of our mechanics; database implementation will help alleviate problems here
 - efficiency (fast loads, no lag) --> have a sturdy database (MongoDB?)
 
 ## Meeting Schedule
