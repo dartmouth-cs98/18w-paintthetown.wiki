@@ -28,7 +28,7 @@ Include any existing solutions and explain how you plan on differentiating your 
 
 ## Proposed Solution
 
-Briefly describe your proposed solution.  How does it work and what does it do?
+We propose a location-based, A-R painting app that pins users against each other in an exciting, "color the world," competition. Users will be able to travel from location to location covering their favorite POI's in silly and fun buckets of paint. As cities are being filled in, users will earn points and unlock new ways to out paint the opposing teams.
 
 ## Team
 
