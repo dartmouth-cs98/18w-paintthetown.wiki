@@ -10,12 +10,14 @@ Welcome to the 18w-paintthetown wiki!
 What is the problem you are aiming to solve? Who are your target users?
 - everyone. app game players. travelers.
 - make traveling more fun, allow user to interact with their environment in a different, fun, competitive way.
+- encourage players to visit new or off the beaten path locations
 
 ## Impact
 
 Briefly explain how the project meets a real-world need.
 - allows people to be creative and "draw on buildings" lol without actually graffitiing things.
 - allows people to connect and interact with their environment in a new, fun way through our game
+- drive traffic to unrecognized/underrated attractions
 
 ## Prior Work
 
