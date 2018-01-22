@@ -37,7 +37,7 @@ Who are your team members? Identify what skills each team member brings to the t
 - Mauricio Esquivel Rogel
 
 
-- Morgan Philie - enjoys working in a team dynamic; flexible schedule; excited about our team idea; willing to self-teach in unfamiliar skill areas; no experience with games/graphics/AR, but experienced with C/Java/Python/NoSQL/MySQL and GIS Spatial Data Modelling
+- Morgan Philie - enjoys working in a team dynamic; flexible schedule; excited about our team idea; willing to self-teach in unfamiliar skill areas; no experience with games/graphics/AR, but experienced with C/Java/Python/NoSQL/MySQL/MongoDB and GIS spatial data modeling
 
 
 - Acacia Hoisington
@@ -67,11 +67,11 @@ large scale: Global stats
 5. Paint Persistence
 6. Paint TURBO
 7. Game Mechanics
-i. user stats/points
-ii. clans
-iii. challenges
-iiii. trivia
-v. generated POIs
+&nbsp; a. user stats/points
+&nbsp; b. clans
+&nbsp; c. challenges
+&nbsp; d. trivia
+&nbsp; e. generated POIs
 8. Finished Product
 
 
@@ -81,7 +81,9 @@ v. generated POIs
 ## Implementation Challenges
 
 What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.
--
+- access to necessary data and libraries (3D models) --> we are researching possible avenues of approach for this problem
+- paint persistence across users --> this will be tricky... key aspect of our implementation; database implementation will help alleviate problems here
+- efficiency (fast loads, no lag) --> have a sturdy database (MongoDB?)
 
 ## Meeting Schedule
 
