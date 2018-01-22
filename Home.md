@@ -34,7 +34,7 @@ We propose a location-based, A-R painting app that pins users against each other
 
 Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc).
 
-- Mauricio Esquivel Rogel
+- Mauricio Esquivel Rogel - experience displaying GeoJSON and TopoJSON topological objects with D3, machine learning, AI, web development, MySQL; no experience with computer graphics, AR, or VR.
 
 
 - Morgan Philie - enjoys working in a team dynamic; flexible schedule; excited about our team idea; willing to self-teach in unfamiliar skill areas; no experience with games/graphics/AR, but experienced with C/Java/Python/NoSQL/MySQL/MongoDB and GIS spatial data modeling
