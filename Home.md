@@ -30,27 +30,42 @@ Briefly describe your proposed solution.  How does it work and what does it do?
 
 Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc).
 
-Mauricio Esquivel Rogel
+- Mauricio Esquivel Rogel
 
 
-Morgan Philie
+- Morgan Philie
 
 
-Acacia Hoisington
+- Acacia Hoisington
 
 
-Theodore Bausch
+- Theodore Bausch
 
 
-Wyatt Prill
+- Wyatt Prill
 
 
-Alexander Sheehan
+- Alexander Sheehan
 
 
 ## Strategy
 
 Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
+
+small scale: Detection 1 building.
+medium scale: finer accuracy. Building poi
+large scale: Global stats
+
+1. Select Buildings
+2. 3D Model/AR Overlay
+3. Basic POIs (Global)
+4. Paint Basic
+5. Paint Persistence
+6. Paint TURBO
+7. Game Mechanics
+a. 
+8. Finished Product
+
 
 #Testing
 - create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth lol
