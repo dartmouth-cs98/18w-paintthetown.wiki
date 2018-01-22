@@ -3,7 +3,7 @@ Welcome to the 18w-paintthetown wiki!
 # PaintTheTown
 ### Wyatt Prill, Mauricio Esquivel Rogel, Morgan Philie, Alexander Sheehan, Theodore Bausch, Acacia Hoisington  | CS98 18W
 
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwji6tXh0OzYAhVBbK0KHQo1BaIQjRx6BAgAEAY&url=http%3A%2F%2Fwww.alamy.com%2Fstock-photo-six-cavalier-king-charles-spaniel-puppies-four-tricolour-and-two-blenheim-156486725.html&psig=AOvVaw14sisBtYRmXWnSrPCe22cy&ust=1516746907500073
+(Team Photo)[https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwji6tXh0OzYAhVBbK0KHQo1BaIQjRx6BAgAEAY&url=http%3A%2F%2Fwww.alamy.com%2Fstock-photo-six-cavalier-king-charles-spaniel-puppies-four-tricolour-and-two-blenheim-156486725.html&psig=AOvVaw14sisBtYRmXWnSrPCe22cy&ust=1516746907500073]
 
 ## Problem Statement
 
