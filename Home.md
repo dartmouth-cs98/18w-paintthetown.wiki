@@ -50,7 +50,7 @@ Who are your team members? Identify what skills each team member brings to the t
 
 
 - Alexander Sheehan
-
+I've had experience working with mobile programming, database management, web app development, and I've worked internships with companies that built mobile apps using unity. I've also been a gamer for years, playing both mobile apps as well as console based games.
 
 ## Strategy
 
