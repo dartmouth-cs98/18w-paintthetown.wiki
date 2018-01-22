@@ -37,7 +37,7 @@ Who are your team members? Identify what skills each team member brings to the t
 - Mauricio Esquivel Rogel
 
 
-- Morgan Philie
+- Morgan Philie - enjoys working in a team dynamic; flexible schedule; excited about our team idea; willing to self-teach in unfamiliar skill areas; no experience with games/graphics/AR, but experienced with C/Java/Python/NoSQL/MySQL and GIS Spatial Data Modelling
 
 
 - Acacia Hoisington
