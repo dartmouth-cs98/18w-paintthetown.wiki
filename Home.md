@@ -67,17 +67,12 @@ large scale: Global stats
 4. Paint Basic
 5. Paint Persistence
 6. Paint TURBO
-7. Game Mechanics
-- user stats/points
-- clans
-- challenges
-- trivia
-- generated POIs
+7. Game Mechanics: user stats/points, clans, challenges, trivia, generated POIs
 8. Finished Product
 
 
 #Testing
-- create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth lol
+- create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth
 
 ## Implementation Challenges
 
