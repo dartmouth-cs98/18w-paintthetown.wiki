@@ -15,7 +15,7 @@ What is the problem you are aiming to solve? Who are your target users?
 ## Impact
 
 Briefly explain how the project meets a real-world need.
-- allows people to be creative and "draw on buildings" lol without actually putting real graffiti on things.
+- allows people to be creative and "draw on buildings" (lol) without actually putting real graffiti on things.
 - allows people to connect and interact with their environment in a new, fun way through our game
 - drive traffic to unrecognized/underrated attractions
 
@@ -23,12 +23,12 @@ Briefly explain how the project meets a real-world need.
 
 Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product.
 - existing apps include VR
-- existing travel/recommendation apps for POIs (including Apple/Google maps) Our major differentiation is game-play/game mechanices
+- existing travel/recommendation apps for POIs (including Apple/Google maps). Our major differentiation is game-play/game mechanics
 - Existing AR games, especially Ingress, which focuses on points of interest suggested by users and features team competition. Our differentiation is the painting angle, along with deeper interaction with POIs (in Ingress for example, every location serves the same game-play purpose)
 
 ## Proposed Solution
 
-We propose a location-based, A-R painting app that pins users against each other in an exciting, "color the world," competition. Users will be able to travel from location to location covering their favorite POI's in silly and fun buckets of paint. As cities are being filled in, users will earn points and unlock new ways to out paint the opposing teams.
+We propose a location-based, A-R painting app that pins users against each other in an exciting, "color the world," competition. Users will be able to travel from location to location covering their favorite POI's in silly and fun buckets of paint. As cities are being filled in, users will earn points and unlock new ways to out paint the opposing teams. Users can compete in challenges (both individually and as a team), compete against one another, or just have fun painting buildings and visiting POIs without the competitive nature.
 
 ## Team
 
@@ -57,9 +57,9 @@ I've had experience working with mobile programming, database management, web ap
 
 Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
 
-small scale: Detection 1 building.
-medium scale: finer accuracy. Building poi
-large scale: Global stats
+small scale: detection (1 building)
+medium scale: finer accuracy; building POIs
+large scale: global stats
 
 Workflow
 1. Select Buildings
@@ -72,12 +72,12 @@ Workflow
 8. Finished Product
 
 Breakdown:
-- 3D POIs- specific buildings, numerous buildings, generated buildings, user-input buildings
-- Paint Graphics- one touch coloring, basic shapes, realistic shapes, drip animation, launch animation, textures
-- Game Mechanics- teams/players, user statistics, team statistics, point system, challenges, trivia
+- 3D POIs- specific buildings --> numerous buildings --> generated buildings --> user-input buildings
+- Paint Graphics- one touch coloring --> basic shapes --> realistic shapes --> drip animation --> launch animation --> textures
+- Game Mechanics- teams/players --> user statistics --> team statistics --> point system --> challenges --> trivia
 
 Testing:
-- create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth
+- create various "dummy users"; play game through their perspective; try things out on buildings of Hanover/Dartmouth
 
 ## Implementation Challenges
 
