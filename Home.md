@@ -89,3 +89,5 @@ What development challenges have you thought about so far?  Identify any risks a
 ## Meeting Schedule
 
 You are required to spend at least 10 hours/week on development. Outline a general weekly meeting schedule with at least 1 time that everybody can make. At least that one meeting must include the entire team in the same room, in person. The rest of the 10 hours may be split into several sessions throughout the week. A nice tool for this is [when2meet](https://www.when2meet.com/).
+
+Sunday 4-5pm ...subject to change, pending availability :)
