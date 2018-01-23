@@ -40,7 +40,7 @@ Who are your team members? Identify what skills each team member brings to the t
 - Morgan Philie - enjoys working in a team dynamic; flexible schedule; excited about our team idea; willing to self-teach in unfamiliar skill areas; no experience with games/graphics/AR, but experienced with C/Java/Python/NoSQL/MySQL/MongoDB and GIS spatial data modeling
 
 
-- Acacia Hoisington
+- Acacia Hoisington - experience with database systems (noSQL, MySQL, MongoDB), smartphone programming (android), machine learning, web dev (nodeJS, reactJS). likes working on a team. no experience with 3D modeling or AR but excited to learn and excited about our idea!
 
 
 - Theodore Bausch
@@ -68,9 +68,8 @@ large scale: Global stats
 5. Paint Persistence
 6. Paint TURBO
 7. Game Mechanics
-7. Game Mechanics
-  1. user stats/points
-  2. clans
+              1. user stats/points
+clans
   3. challenges
   4. trivia
   5. generated POIs
