@@ -71,7 +71,7 @@ large scale: Global stats
 8. Finished Product
 
 
-###Testing
+Testing:
 - create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth
 
 ## Implementation Challenges
