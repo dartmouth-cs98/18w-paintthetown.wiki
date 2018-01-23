@@ -43,7 +43,7 @@ Who are your team members? Identify what skills each team member brings to the t
 - Acacia Hoisington - experience with database systems (noSQL, MySQL, MongoDB), smartphone programming (android), machine learning, web dev (nodeJS, reactJS). likes working on a team. no experience with 3D modeling or AR but excited to learn and excited about our idea!
 
 
-- Theodore Bausch
+- Theodore Bausch - experience with Android development, computer architecture, and databases (MariaDB/MongoDB). No experience with web dev or 3d modeling/graphics, but excited to learn more! Languages: Python, Java, and a little C and assembly. 
 
 
 - Wyatt Prill
