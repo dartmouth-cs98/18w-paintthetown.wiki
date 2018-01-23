@@ -1,21 +1,21 @@
 Welcome to the 18w-paintthetown wiki!
 
 # PaintTheTown
-### Wyatt Prill, Mauricio Esquivel Rogel, Morgan Philie, Alexander Sheehan, Theodore Bausch, Acacia Hoisington  | CS98 18W
+### By Wyatt Prill, Mauricio Esquivel Rogel, Morgan Philie, Alexander Sheehan, Theodore Bausch, Acacia Hoisington  | CS98 18W
 
 ![Team Photo](http://c8.alamy.com/comp/K2GGBH/six-cavalier-king-charles-spaniel-puppies-four-tricolour-and-two-blenheim-K2GGBH.jpg)
 
 ## Problem Statement
 
 What is the problem you are aiming to solve? Who are your target users?
-- everyone. app game players. travelers.
 - make traveling more fun, allow user to interact with their environment in a different, fun, competitive way.
 - encourage players to visit new or off the beaten path locations
+- target users: everyone. app game players. travelers.
 
 ## Impact
 
 Briefly explain how the project meets a real-world need.
-- allows people to be creative and "draw on buildings" lol without actually graffitiing things.
+- allows people to be creative and "draw on buildings" lol without actually putting real graffiti on things.
 - allows people to connect and interact with their environment in a new, fun way through our game
 - drive traffic to unrecognized/underrated attractions
 
@@ -61,15 +61,20 @@ small scale: Detection 1 building.
 medium scale: finer accuracy. Building poi
 large scale: Global stats
 
+Workflow
 1. Select Buildings
 2. 3D Model/AR Overlay
 3. Basic POIs (Global)
 4. Paint Basic
 5. Paint Persistence
 6. Paint TURBO
-7. Game Mechanics: user stats/points, clans, challenges, trivia, generated POIs
+7. Game Mechanics
 8. Finished Product
 
+Breakdown:
+- 3D POIs- specific buildings, numerous buildings, generated buildings, user-input buildings
+- Paint Graphics- one touch coloring, basic shapes, realistic shapes, drip animation, launch animation, textures
+- Game Mechanics- teams/players, user statistics, team statistics, point system, challenges, trivia
 
 Testing:
 - create various "dummy users". play game through their perspective. try things out on buildings of Hanover/dartmouth
