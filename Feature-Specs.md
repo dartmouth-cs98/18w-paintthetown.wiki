@@ -10,3 +10,8 @@
 * Shop/Point System
 * Special POI
 * Friend page/Newsfeed/Competition
+
+#Possible
+* Chat system
+* Small team competitions
+* Create your own team
