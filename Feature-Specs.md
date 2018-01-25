@@ -1,5 +1,6 @@
 # Specs
-* AR painting
+* VR painting
+* Bird's Eye View
 * POI Detection
 * Scoring system - user vs. team vs friends vs global
 * Login/Sign up
@@ -11,7 +12,7 @@
 * Special POI
 * Friend page/Newsfeed/Competition
 
-#Possible
+# Possible
 * Chat system
 * Small team competitions
 * Create your own team
