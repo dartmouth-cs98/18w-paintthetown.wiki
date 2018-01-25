@@ -1,4 +1,4 @@
-# User Personas
+## These user stories will tell you a little bit about how potential users would use our product.
 
 ### Meet our Users
 
