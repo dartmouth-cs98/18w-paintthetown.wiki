@@ -1,6 +1,9 @@
 # Specs
 * VR painting
 * Bird's Eye View
+* Two views of paint on buildings
+    * unique paint colors
+    * team ownership of paint
 * POI Detection
 * Scoring system 
     * user vs. team vs friends vs global
