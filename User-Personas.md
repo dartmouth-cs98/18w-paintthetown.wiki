@@ -1,4 +1,4 @@
-## These user stories will tell you a little bit about how potential users would use our product.
+These user stories will tell you a little bit about how potential users would use our product.
 
 ### Meet our sample users:
 
