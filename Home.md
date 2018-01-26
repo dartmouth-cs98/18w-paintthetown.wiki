@@ -46,7 +46,7 @@ Who are your team members? Identify what skills each team member brings to the t
 - Theodore Bausch - experience with Android development, computer architecture, and databases (MariaDB/MongoDB). No experience with web dev or 3d modeling/graphics, but excited to learn more! Languages: Python, Java, and a little C and assembly. 
 
 
-- Wyatt Prill
+- Wyatt Prill - Loves working in a team, enjoys managing and organizing. Likes hanging out in 3FB and working with friends. Worked with Android smartphones and app creation, database systems (MongoDB, MySQL, NoSQL), and linux systems. No experience in 3D modelling or Unity. Languages: Python, Java
 
 
 - Alexander Sheehan - 
