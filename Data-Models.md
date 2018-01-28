@@ -21,7 +21,7 @@ tool: {
 # team
 team: {
   members: user,
-  territory: building,
+  territory: block,
   bonuses
 }
 
@@ -35,8 +35,21 @@ building: {
 # POI
 poi: {
   location,
+  block,
   type,
   trivia,
   building
+}
+
+# Map
+map: {
+  points: poi,
+  blocks: block,
+}
+
+# Block (territory on map)
+block: {
+  location,
+  requiredPOI poi
 }
 
