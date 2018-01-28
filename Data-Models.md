@@ -3,7 +3,7 @@ user: {
   id,
   email,
   name,
-  team,
+  team: team,
   unlocked: tool,
   friends,
   blocked
