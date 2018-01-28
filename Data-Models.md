@@ -9,10 +9,17 @@ user: {
   blocked
 }
 
+# team
+team: {
+  members: user,
+  territory: building,
+  bonuses
+}
+
 # Building
 building: {
   model,
-  leadTeam,
+  leadTeam: team,
   paint
 }
 
