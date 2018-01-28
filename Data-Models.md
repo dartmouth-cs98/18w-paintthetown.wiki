@@ -4,9 +4,17 @@ user: {
   email,
   name,
   team,
-  unlocked,
+  unlocked: tool,
   friends,
   blocked
+}
+
+# tool
+tool: {
+  name,
+  radius,
+  sprite,
+  physics
 }
 
 # team
