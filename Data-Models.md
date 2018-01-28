@@ -14,7 +14,8 @@ tool: {
   name,
   radius,
   sprite,
-  physics
+  physics,
+  usesPerDay
 }
 
 # team
