@@ -1,8 +1,10 @@
 # User account
 user: {
   id,
+  email,
   name,
   team,
+  unlocked,
   friends,
   blocked
 }
