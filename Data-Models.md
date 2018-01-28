@@ -7,3 +7,18 @@ user: {
   blocked
 }
 
+# Building
+building: {
+  model,
+  leadTeam,
+  paint
+}
+
+# POI
+poi: {
+  location,
+  type,
+  trivia,
+  building
+}
+
