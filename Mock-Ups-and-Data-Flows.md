@@ -6,4 +6,4 @@ Click [here](https://slack-files.com/T2AA1QUF7-F900M1RKK-d3367ffa47) to see some
 
 Click [here](https://slack-files.com/T2AA1QUF7-F900M0MPT-f4a673838f) to see the user flow through the game.
 
-Lastly, click [here](https://slack-files.com/T2AA1QUF7-F900LUTTK-02f4dc0641) to see the flow of our thought process for the social media platform ideas.
+Lastly, click [here](https://slack-files.com/T2AA1QUF7-F900LUTTK-02f4dc0641) to see the flow of our thought process for various aspects of the game and notes to consider.
