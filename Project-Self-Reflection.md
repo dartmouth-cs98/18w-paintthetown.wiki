@@ -4,7 +4,7 @@
 *Revisit your original goals (check out your project proposal).*
 
 #### What progress did you make towards your original MPV / on your stretch goals?
-Our progress is moving toward our originally proposed solution. We have become more concrete in the vision of VR, as opposed to working on an AR solution.
+Our progress is moving toward our originally proposed solution. We have become more concrete in the vision of VR, as opposed to working on an AR solution. We have a concept of an "overworld" / bird's eye view game map, which toggles to a first-person / street view to paint buildings. We have created a clearer vision of what users will see when they select a building to paint, and we have prioritized our game features in order to ensure we are perfecting the most important features first. Thus, our main points of progress have been in terms of functionality. We still have more to finish in the functionality field, and even more to hone down in the design/style/UI categories.
 
 #### How is your project different from what you envisioned?
 Generally speaking, our project is shaping up to be what we initially expected it to be. Not counting the numerous ideas we had before we settled on Paint the Town, our vision and our product have only gotten closer as time progresses. The only unexpected aspect of this project was the learning curve for Unity; a lot of time and effort went into learning the tool and setting it up so that we won't have any problems with it down the line.
