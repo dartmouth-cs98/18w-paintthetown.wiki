@@ -12,9 +12,7 @@ Generally speaking, our project is shaping up to be what we initially expected i
 We are very happy and quite excited about the direction that our project is headed. This comes from our great team dynamic, hard work, and feedback we've received whenever we pitch our ideas. What was especially exciting was demoing the app in front of first time users. We were initially unsure of how exactly people would receive the idea of an urban exploration app, but we left the demo feeling very confident that we'll only generate more user interest as time goes on.
 
 #### What do you wish had gone differently / are there features you wish you hadn't made or made differently?
-So far there have been no features that we wish we hadn't made. Up until this point we've set up the structure of the game, so there wasn't a lot of variability in ways for us to attack the problem. 
-
--Maybe mention the fact that there are now distinct roles for each person? Rather than following Tim's suggestion and have everyone working on everything. I (Wyatt) personally think it worked out well so far, though it may be good to mention that we hope to get everyone up to speed on each aspect of the project.
+So far there have been no features that we wish we hadn't made. Up until this point we've set up the structure of the game, so there wasn't a lot of variability in ways for us to attack the problem. Against Tim's initial advice, we have sort of established distinct roles amongst our team members -- certain people are working on certain things across the group. While this has worked well so far, we hope to get everyone up to speed on each aspect of the project so that we may be more well-rounded and diverse going into our second term.
 
 ## Feedback
 *What feedback from last term do you think is relevant and interesting to incorporate. List your feedback and label them with how they stack up for your vision.*
@@ -26,16 +24,18 @@ So far there have been no features that we wish we hadn't made. Up until this po
    * "Maybe a larger map so that you can visually see what has been conquered in an area?"  -This is a feature we hope to implement soon.
 * [stretch goal 🍦]
    *Any feature that sits on top of the game (i.e. special challenges)
-   *What else?
+   *Expanding the social piece of the game -- making small teams of just your friends?
 * [rejected ⛔]
-   *Do we have any rejected ideas??
+   *Do we have any rejected ideas?? ...Not really. Some people weren't stoked on logging in through Facebook (especially given recent news).
 
 ## Questions
 *Think about where the project is headed.*
 
 #### What are some questions that you/users have about direction/features/functionality that could use validation?
+How much free will does the user have? I.e.: Can they create their own teams? Can they paint whatever they want? Or, do we only assign them to their team, and do we constrict buildings they can paint to only certain "points of interest"?
 
 #### Think of ways that you might validate this: discussion with your team, advice from me, polling the class, asking users, and/or collecting and analyzing usage data. Write down some ideas here.
+We can use feedback from Demo Day to make decision about things like small teams of friends. Issues that deal with what is "paintable" is more reliant on our capabilities of data storage and such, so we should continue to discuss features like that as a team.
 
 ## Vision
 *Refine your vision.*
