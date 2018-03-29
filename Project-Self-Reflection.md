@@ -4,6 +4,7 @@
 *Revisit your original goals (check out your project proposal).*
 
 #### What progress did you make towards your original MPV / on your stretch goals?
+Our progress is moving toward our originally proposed solution. We have become more concrete in the vision of VR, as opposed to working on an AR solution.
 
 #### How is your project different from what you envisioned?
 Generally speaking, our project is shaping up to be what we initially expected it to be. Not counting the numerous ideas we had before we settled on Paint the Town, our vision and our product have only gotten closer as time progresses. The only unexpected aspect of this project was the learning curve for Unity; a lot of time and effort went into learning the tool and setting it up so that we won't have any problems with it down the line.
