@@ -3,5 +3,8 @@
 
 * Wyatt:^Ditto.
 
+* Ted: I'd like to see more refined controls for every aspect of the game. Right now, the way I set up the POI painting is 
+pretty jittery and the compass heading stuff for the overview is clunky. I think things could be made more intuitive and user friendly.
+
 # Team
 ^^Ditto.
