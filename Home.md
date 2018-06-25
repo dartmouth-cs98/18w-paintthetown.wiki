@@ -14,14 +14,14 @@ What is the problem you are aiming to solve? Who are your target users?
 
 ## Impact
 
-Briefly explain how the project meets a real-world need.
+How does the project meets a real-world need?
 - allows people to be creative and "draw on buildings" (lol) without actually putting real graffiti on things.
 - allows people to connect and interact with their environment in a new, fun way through our game
 - drive traffic to unrecognized/underrated attractions
 
 ## Prior Work
 
-Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product.
+How do you plan on differentiating your product?
 - existing apps include VR
 - existing travel/recommendation apps for POIs (including Apple/Google maps). Our major differentiation is game-play/game mechanics
 - Existing AR games, especially Ingress, which focuses on points of interest suggested by users and features team competition. Our differentiation is the painting angle, along with deeper interaction with POIs (in Ingress for example, every location serves the same game-play purpose)
@@ -50,12 +50,12 @@ Who are your team members? Identify what skills each team member brings to the t
 
 
 - Alexander Sheehan - 
-I've had experience working with mobile programming, database management, web app development, and I've worked internships with companies that built mobile apps using unity. I've also been a gamer for years, playing both mobile apps as well as console based games.
+I've had experience working with mobile programming, game development, database management (MongoDB, MySQL, NoSQL), web app development, and I've worked internships with companies that built mobile apps using Unity. Super excited to work with a team! Languages: Python, C#, C, Javascript, Java.
 
 
 ## Strategy
 
-Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
+Outline of development strategy with general feature milestones - identified minimum viable product features and optional stretch goals. How do you plan on testing your project?
 
 small scale: detection (1 building)
 medium scale: finer accuracy; building POIs
